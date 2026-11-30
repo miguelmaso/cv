@@ -2,6 +2,8 @@
 
 \usepackage[english]{babel}
 \usepackage{cv}
+\usepackage{enumitem}
+\setlist[itemize]{nosep, leftmargin=1.2em}
 
 \addbibresource{cv.bib}
 
@@ -10,106 +12,87 @@
 \begin{document}
 \maketitle
 \begin{tabularx}{\linewidth}{lCr}
-\email{miguel.maso@upc.edu} &
+\email{miguelmaso@gmail.com} &
 +34 717 712 217 &
-Chartered Civil Engineer, Nº 36285\\[-.2em]
-City: Barcelona (08006) &
-Birth date: 9/4/1989 &
+\href{https://github.com/miguelmaso}{\faGithub \ github.com/miguelmaso}\\[-.2em]
+Barcelona (EU citizen) &
+Open to relocate to Paris &
 \href{https://www.linkedin.com/in/miguel-maso/}{\faLinkedin \ linkedin.com/in/miguel-maso} \\[-.2em]
 \end{tabularx}
 
 
-\section{CV Summary}
-Civil Engineer and PhD in Computational Mechanics with a hybrid background combining advanced structural engineering and software development. Experienced in bridging the gap between numerical theory and industrial application, with proficiency in C++, Python, .NET, and BIM APIs.
+\section{Summary}
+PhD in Computational Mechanics who turns technical problems into software for technical users. Since 2017 I have designed numerical tools used by others: solvers in the open-source framework Kratos Multiphysics, and HyperFEM.jl, a Julia finite element library I co-develop.
 
-As Head of Development and Innovation at SOCOTEC, I spearheaded the automation of design processes and interoperability between calculation models and BIM. My doctoral background in numerical methods (FEM, Fluid-Structure Interaction) enables me to tackle complex physical simulation problems—from source code to practical solutions.
-
-Currently a Research Scientist at the Universidad Politécnica de Cartagena (UPCT), developing high-performance finite element simulations for underwater acoustics within the EU-funded project PRIORITY. I am seeking to apply my technical expertise within high-level engineering software development environments.
+For three years I led the development of in-house engineering tools at SOCOTEC: I gathered needs from engineers and BIM modellers, scoped and built the tools, and delivered them to 20+ users. The main lesson was that faster tools do not make faster projects on their own; the real problem was coordination. I want to understand the workflow and the user before deciding what to build, in a product role where modelling, mathematics and software meet real users.
 
 
-\section{Core competencies \& technical skills}
+\section{Skills}
 \begin{description}
-    % \itemsep=-.3em
-    \item[Advanced simulation \& physics]
-        \emph{Computational mechanics}: Expertise in FEM, CFD, Particle-methods, Stabilization of hyperbolic equations.
-        \emph{Structural analysis}: Vibration assessment, Disproportional collapse, CFD for Fire/Wind engineering, non-linear structural analysis.
-        \emph{Ocean \& coastal}: Shallow water equations modelling, landslide-generated waves simulation.
-    \item[Scientific programming \& automation]
-        \emph{Languages}: C++ (high-performance solvers), Python \& Julia (Data processing/Scripting), C\# / .NET (Windows ecosystem).
-        \emph{Platforms}: Windows, Linux.
-        \emph{BIM development}: Advanced interoperability using Revit API and Robot Structural Analysis API.
-        \emph{Version control}: Git, CI/CD workflows.
-    \item[Languages] Spanish (native) - Catalan (Native) - English (C1) - Italian (B1)
+    \item[Software engineering]
+        \emph{Languages}: Python, Julia, C++, C\# / .NET.
+        \emph{Practices}: Git, pull-request code review, CI, automated testing and documentation in open-source projects; AI-assisted development (Claude Code).
+        \emph{Platforms}: Linux, Windows.
+    \item[Applied mathematics \& modelling]
+        Numerical methods for PDEs (FEM, CFD, particle methods), nonlinear solvers, stabilisation of hyperbolic conservation laws, constitutive modelling and calibration of models against experimental data.
+    \item[Engineering domain]
+        Structural dynamics and robustness, CFD for wind and fire, BIM interoperability (Revit and Robot Structural Analysis APIs).
+    \item[Languages] Spanish (native), Catalan (native), English (C1), Italian (B1)
 \end{description}
 
 
-\section{Employment history}
+\section{Experience}
 \begin{tabularx}{\linewidth}{lX}
     2026 -- \enspace \dots &
     \textbf{Universidad Politécnica de Cartagena (UPCT)} - Dept. of Applied Mathematics and Statistics \newline
-    Research Scientist (permanent contract) \\
+    Research Scientist (permanent contract)
+    \begin{itemize}
+        \item Core developer of \href{https://github.com/MultiSimOLab/HyperFEM.jl}{HyperFEM.jl}, an open-source Julia library for nonlinear multiphysics simulation, shaping its architecture, solution strategies and performance.
+        \item High-performance finite element simulation for underwater acoustics in the EU-funded project PRIORITY.
+    \end{itemize} \\
 
     2025 -- 2026 &
     \textbf{International Centre for Numerical Methods in Engineering (CIMNE)} \newline
-    Postdoctoral researcher \\
-
-    2022 -- 2026 &
-    \textbf{Universitat Politècnica de Catalunya (UPC)} - School of Civil Engineering \newline
-    Adjunct lecturer \\ 
+    Postdoctoral researcher
+    \begin{itemize}
+        \item Constitutive models for electro-active polymers, implemented in Julia and calibrated against experimental data.
+    \end{itemize} \\
 
     2022 -- 2025 &
     \textbf{SOCOTEC Spain} - Buildings and cities \newline
-    Specialist Engineer, Head of Development and Innovation \\
+    Specialist Engineer, Head of Development and Innovation
+    \begin{itemize}
+        \item Scoped, built and delivered in-house tools (C\# / .NET, Python, Revit and Robot APIs) that connect structural analysis models with BIM, used by 20+ engineers and BIM modellers. They removed manual data re-entry and the errors it caused.
+        \item Led a small team: a full-time remote developer (Vietnam) and engineers and BIM modellers in Barcelona, whose feedback I used to find needs and to check that the tools gave correct results.
+        \item Learned that faster tools alone did not shorten delivery: without coordination, engineers simply iterated more. The bottleneck was the workflow between people, not the speed of any single task.
+        \item Specialist work on complex projects (Zaha Hadid, Arup, SACYR): vibration analysis, progressive collapse, CFD for wind and fire.
+    \end{itemize} \\
+
+    2024 -- 2025 &
+    \textbf{Hormipresa} \newline
+    External consultant
+    \begin{itemize}
+        \item Automated the technical review of lifting assemblies in precast concrete elements, reducing review time.
+    \end{itemize} \\
+
+    2022 -- 2026 &
+    \textbf{Universitat Politècnica de Catalunya (UPC)} - School of Civil Engineering \newline
+    Adjunct lecturer: Structural Dynamics (MSc), Numerical Methods (BSc) \\
 
     2017 -- 2022 &
     \textbf{International Centre for Numerical Methods in Engineering (CIMNE)} \newline
-    PhD Candidate (FPI Fellowship) \\
+    PhD Candidate (FPI Fellowship)
+    \begin{itemize}
+        \item Designed and implemented coupled shallow water and 3D Navier--Stokes solvers in C++ and Python within \href{https://github.com/KratosMultiphysics/Kratos}{Kratos Multiphysics}, an open-source multiphysics framework.
+        \item Visiting researcher at CIMAT, Mexico (2017).
+    \end{itemize} \\
 \end{tabularx}
-
-
-\section{Selected industry projects}
-
-\subsection{Advanced Structural Analysis \& Complex Dynamics}
-\parbox{\linewidth}{
-    Mercury Tower, Malta (2024) Zaha Hadid \newline
-    \emph{Challenge}: Structural dynamic assessment for a "Flying Theatre" attraction within a signature high-rise building. \newline
-    \emph{Solution}: Conducted advanced vibration analysis to ensure strict compliance with Serviceability Limit States (SLS) and human comfort criteria under dynamic loading scenarios.}
-
-\parbox{\linewidth}{
-    New Velindre Cancer Centre, Cardiff (2022 -- 2025) SACYR \newline
-    \emph{Challenges}: Design of critical healthcare infrastructure with stringent requirements for isolation and safety against accidental loads. \newline
-    \emph{Solutions}: Led vibration studies for the isolation of highly sensitive medical equipment (MRI/Scanners). Led the analysis of structural robustness against progressive collapse ensuring facility operability.}
-
-\subsection{Multiphysics and forensic analysis}
-\parbox{\linewidth}{
-    Thermo-mechanical analysis (2023) SOCOTEC France \newline
-    Executed coupled CFD-Structural simulations to predict failure modes in industrial warehouses under fire loads, accurately modeling thermo-plastic deformations.}
-
-\parbox{\linewidth}{
-    Pedralbes Monastery (2024) Heritage site \newline
-    Forensic pathology analysis via numerical modeling of crack propagation, followed by the design of corrective measures for the stabilization of the historic 15th-century dome.}
-
-\parbox{\linewidth}{
-    Garellano residential tower (2025) Arup \newline
-    Computational Fluid Dynamics (CFD) analysis to determine wind loads on the facade of a high-rise residential complex.}
-
-\subsection{Computational Design \& BIM Automation (R\&D)}
-\parbox{\linewidth}{
-    Head of Development \& Innovation (2022 -- 2025) SOCOTEC Spain - Buildings \& cities \newline
-    Developed proprietary algorithms (C\# / .NET / Python) to enable direct interoperability between calculation models and BIM software (Revit/Robot), effectively eliminating manual rework and data entry errors.}
-
-\parbox{\linewidth}{
-    External consultant (2024 -- 2025) Hormipresa \newline
-    Implemented automated processes for the review of lifting assemblies in precast concrete elements, optimizing safety standards and significantly reducing technical review times.}
-
-
-\printbibliography[heading={bibintoc}, title={Participation in R+D+i projects}, type=project]
 
 
 \section{Education}
 \begin{tabularx}{\linewidth}{lX}
     2017 -- 2022 &
-    \textbf{PhD in Civil Engineering} \newline
+    \textbf{PhD in Civil Engineering} (Computational Mechanics) \newline
     UPC, Barcelona, Spain \\
 
     2013 -- 2015 &
@@ -124,44 +107,7 @@ Currently a Research Scientist at the Universidad Politécnica de Cartagena (UPC
 
 \section{Selected publications}
 \textit{Full list available on ORCID \href{https://orcid.org/0000-0003-0962-8550}{\faOrcid \ 0000-0003-0962-8550}}
-\printbibliography[heading=none, keyword=highlight]
-% \section{Publications}
-% \printbibliography[heading={subbibliography}, title={Journal papers}, type=article]
-% \printbibliography[heading={subbibliography}, title={Theses}, type=thesis]
-% \printbibliography[heading={subbibliography}, title={Conferences}, type=inproceedings]
-
-
-\section{Academic and professional activities}
-\begin{itemize}
-    \item \textbf{University teaching} (2017 - present): Adjunct Lecturer at UPC (Barcelona School of Civil Engineering). Subjects: Structural Dynamics (Master's Degree) and Numerical Methods (Bachelor's Degree)
-    \item \textbf{International Research Stays}: Visiting Researcher at CIMAT (Mexico). Research on stabilized formulations for hyperbolic conservation laws (2017)
-    \item \textbf{Industry Outreach}: Speaker at the Association of Structural Consultants (ACE) on "Structural Sustainability and Decarbonization Criteria" (2024, 2025)
-\end{itemize}
-
-
-% \section{Stays}
-% \textbf{Visiting researcher, Centro de Investigación en Matemáticas.} Purpose: Research. Comparable tasks: WP3 of project
-% TCAiNMaND-PIRSES-GA-2013-612607 Numerical Methods for Real Time Computations Research on stabilized
-% formulations the Finite Element Method applied to hyperbolic conservation laws. 18/07/2017 - 19/10/2017.
-
-% \section{Teaching activities}
-% \begin{tabularx}{\linewidth}{lX}
-%     2022 - \enspace \dots &
-%     \textbf{Structural Dynamics.} Credits: 7'5. Degree: Master's degree in Structural \& Construction Engineering. UPC. \\
-
-%     2022 - 2022 &
-%     \textbf{Structural Analysis.} Credits: 7'5. Degree: Master's degree in Civil Engineering. UPC. \\
-
-%     2017 - 2017 &
-%     \textbf{Numerical Methods.} Credits: 6. Degree: Bachelor's degree in Materials Engineering. UPC. \\
-% \end{tabularx}
-
-% \section{Divulgation activities}
-% \parbox{\linewidth}{
-%     Subject: Sostenibilidad de las estructuras. Criterios para la descarbonización. \\
-%     Promoting entity: Asociación de Consultores de Estructuras (ACE) \\
-%     Organizing entity: Fundació Privada Institut d'Estudis Estructurals \\
-%     Dates: 16/10/2024 – 13/11/2024; \hspace{2pt} 29/09/2025 – 03/11/2025}
+\printbibliography[heading=none, keyword=highlight, type=article]
 
 
 \end{document}
